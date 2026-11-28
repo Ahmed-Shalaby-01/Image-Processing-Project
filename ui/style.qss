@@ -1,0 +1,331 @@
+/* =====================================================================
+   ألوان الثيم
+   الخلفية (كحلي) : #0a1128      الكروت والبانلات : #0f1a3a
+   النص الأساسي   : #e6edf7      النص الخافت      : #7f93b8
+   الأزرق         : #3b82f6      البنفسجي         : #8b5cf6
+   ===================================================================== */
+
+/* ---------- الخلفية العامة ---------- */
+QMainWindow,
+QWidget#splash,
+QWidget#mainRoot {
+    background-color: #0a1128;
+}
+
+QLabel { color: #e6edf7; }
+
+/* ---------- Splash screen ---------- */
+QLabel#splashTitle {
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+QLabel#splashSub {
+    font-size: 13px;
+    color: #7f93b8;
+}
+
+/* ---------- Hero page ---------- */
+QLabel#heroSubtitle {
+    font-size: 16px;
+    color: #9fb0d0;
+}
+
+QFrame#sourceCard {
+    background-color: #0f1a3a;
+    border: 2px dashed #2a3f73;
+    border-radius: 18px;
+}
+
+QPushButton#primaryButton {
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 14px 40px;
+    border: none;
+    border-radius: 12px;
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #3b82f6, stop:1 #8b5cf6);
+}
+
+QPushButton#primaryButton:hover {
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #5b9bff, stop:1 #a07bff);
+}
+
+QPushButton#primaryButton:pressed {
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #2f6fe0, stop:1 #7248d8);
+}
+
+/* ---------- Message boxes (عشان النص ميبقاش فاتح على خلفية فاتحة) ---------- */
+QMessageBox { background-color: #0a1128; }
+
+/* ---------- Editor page: البانلات ---------- */
+QFrame#sidePanel,
+QFrame#bottomPanel {
+    background-color: #0f1a3a;
+    border: 1px solid #1c2b57;
+    border-radius: 16px;
+}
+
+QFrame#sidePanel QLabel,
+QFrame#bottomPanel QLabel { background: transparent; }
+
+QLabel#panelTitle {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #7f93b8;
+}
+
+/* ---------- Editor page: أزرار التعديلات ---------- */
+QPushButton#toolButton {
+    text-align: left;
+    padding: 12px 16px;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    background-color: #14224a;
+    color: #e6edf7;
+    font-size: 14px;
+}
+
+QPushButton#toolButton:hover {
+    background-color: #1b2d63;
+    border: 1px solid #3b82f6;
+}
+
+QPushButton#toolButton:pressed { background-color: #22397a; }
+
+/* أزرار البانل اللي تحت: النص في النص */
+QFrame#bottomPanel QPushButton#toolButton {
+    text-align: center;
+    padding: 10px 20px;
+}
+
+/* ---------- Editor page: الصورة وزرار الطي ---------- */
+QLabel#imageTitle {
+    font-size: 13px;
+    color: #7f93b8;
+}
+
+QLabel#imageViewer {
+    background-color: #0d1735;
+    border: 1px solid #1c2b57;
+    border-radius: 14px;
+    color: #7f93b8;
+}
+
+QPushButton#toggleButton {
+    border: 1px solid #2a3f73;
+    border-radius: 15px;
+    background-color: #14224a;
+    color: #9fb0d0;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+QPushButton#toggleButton:hover {
+    background-color: #1b2d63;
+    border: 1px solid #3b82f6;
+    color: #ffffff;
+}
+/* ---------- Editor page: زرار المجموعة (Color Filter) وهو مفتوح ---------- */
+QPushButton#toolButton[active="true"] {
+    background-color: #1b2d63;
+    border: 1px solid #3b82f6;
+}
+
+/* ---------- Editor page: سهم الرجوع ---------- */
+QPushButton#backButton {
+    border: none;
+    background: transparent;
+    color: #9fb0d0;
+    font-size: 24px;
+    font-weight: 700;
+    padding: 0px;
+}
+
+QPushButton#backButton:hover {
+    color: #ffffff;
+    background-color: #1b2d63;
+    border-radius: 8px;
+}
+/* ---------- Editor page: أزرار الألوان (اللون الخفيف بييجي من الكود) ---------- */
+QPushButton#colorButton {
+    text-align: left;
+    padding: 6px 14px;
+    border-radius: 9px;
+    color: #e6edf7;
+    font-size: 13px;
+}
+
+/* ---------- Editor page: الـ scroll جوا البانل الشمال ---------- */
+QScrollArea#panelScroll,
+QScrollArea#panelScroll > QWidget,
+QWidget#scrollContent {
+    background: transparent;
+    border: none;
+}
+
+QScrollBar:vertical {
+    width: 8px;
+    background: transparent;
+    margin: 0;
+}
+
+QScrollBar::handle:vertical {
+    background: #2a3f73;
+    border-radius: 4px;
+    min-height: 30px;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical { height: 0; }
+
+QScrollBar::add-page:vertical,
+QScrollBar::sub-page:vertical { background: none; }
+/* ---------- Editor page: زرارين Reset / Save ---------- */
+QPushButton#saveButton {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #3b82f6, stop:1 #8b5cf6);
+}
+
+QPushButton#saveButton:hover {
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #5b9bff, stop:1 #a07bff);
+}
+
+QPushButton#saveButton:pressed {
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #2f6fe0, stop:1 #7248d8);
+}
+
+QPushButton#resetButton {
+    color: #e6edf7;
+    font-size: 14px;
+    border: 1px solid #2a3f73;
+    border-radius: 10px;
+    background-color: transparent;
+}
+
+QPushButton#resetButton:hover {
+    background-color: #14224a;
+    border: 1px solid #3b82f6;
+}
+
+QPushButton#resetButton:pressed { background-color: #1b2d63; }
+/* ---------- Editor page: كلمة Filters (بتبقى زرار للرجوع لما المجموعة تتفتح) ---------- */
+QPushButton#headingButton {
+    border: none;
+    background: transparent;
+    color: #7f93b8;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 0px;
+    text-align: left;
+}
+
+/* ---------- Editor page: زرار Compare with original ---------- */
+QPushButton#compareButton {
+    color: #9fb0d0;
+    font-size: 14px;
+    border: 1px dashed #2a3f73;
+    border-radius: 10px;
+    background-color: transparent;
+}
+
+QPushButton#compareButton:hover {
+    color: #e6edf7;
+    background-color: #14224a;
+    border: 1px dashed #3b82f6;
+}
+
+QPushButton#compareButton:pressed {
+    color: #ffffff;
+    background-color: #1b2d63;
+    border: 1px solid #3b82f6;
+}
+/* ---------- Editor page: زرار Save to PC (سماوي ← أزرق، يتميز عن Save) ---------- */
+QPushButton#exportButton {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #22b8e8, stop:1 #3b82f6);
+}
+
+QPushButton#exportButton:hover {
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #4cc9f0, stop:1 #5b9bff);
+}
+
+QPushButton#exportButton:pressed {
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #1a9cc7, stop:1 #2f6fe0);
+}
+
+/* ---------- البانل اللي تحت: فاصل رفيع + Change image + Reset all edits ---------- */
+QFrame#vSeparator {
+    background-color: #1c2b57;
+    border: none;
+}
+
+QPushButton#changeImageButton {
+    color: #9cc3ff;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 0px 20px;
+    border: 1px solid #3b82f6;
+    border-radius: 10px;
+    background-color: rgba(59, 130, 246, 0.10);
+}
+
+QPushButton#changeImageButton:hover {
+    color: #ffffff;
+    background-color: rgba(59, 130, 246, 0.24);
+}
+
+QPushButton#changeImageButton:pressed {
+    background-color: rgba(59, 130, 246, 0.34);
+}
+
+QPushButton#resetAllButton {
+    color: #f19a9a;
+    font-size: 14px;
+    padding: 0px 20px;
+    border: 1px solid rgba(248, 113, 113, 0.45);
+    border-radius: 10px;
+    background-color: rgba(248, 113, 113, 0.08);
+}
+
+QPushButton#resetAllButton:hover {
+    color: #ffc2c2;
+    border: 1px solid rgba(248, 113, 113, 0.85);
+    background-color: rgba(248, 113, 113, 0.18);
+}
+
+QPushButton#resetAllButton:pressed {
+    background-color: rgba(248, 113, 113, 0.28);
+}
+
+QPushButton#resetAllButton:disabled {
+    color: #4a5c85;
+    border: 1px solid #1c2b57;
+    background-color: transparent;
+}
+
+/* ---------- نوافذ التأكيد (Yes / No) على الثيم ---------- */
+QMessageBox QPushButton {
+    background-color: #14224a;
+    color: #e6edf7;
+    border: 1px solid #2a3f73;
+    border-radius: 8px;
+    padding: 6px 18px;
+    min-width: 70px;
+}
+
+QMessageBox QPushButton:hover {
+    background-color: #1b2d63;
+    border: 1px solid #3b82f6;
+}
